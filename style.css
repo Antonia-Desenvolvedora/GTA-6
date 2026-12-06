@@ -1,0 +1,173 @@
+/* 1. Configuração Geral */
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    background-color: #171126;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. Cabeçalho */
+
+header{
+    background-color: #211532;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1{
+    color: #FF4FA3;
+    font-size: 32px;
+    margin: 0;
+}
+
+/* 3. Navegação */
+
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #FF7A24;
+}
+
+/* 4. Seções */
+
+.banner{
+    min-height: 400px;
+
+    background: linear-gradient(
+        135deg,
+        #8A2BE2,
+        #FF4FA3,
+        #FF7A24
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 30px;
+}
+
+.banner h2{
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.banner p{
+    font-size: 19px;
+}
+
+/* 5. Seção de Conteúdo */
+
+.botao{
+    background-color: #171126;
+    color: #fff;
+    
+    padding: 15px 25px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    margin-top: 20px;
+
+    transition: 0.3s;
+}
+
+.botao:hover{
+    background-color: #FF4FA3;
+    transform: scale(1.05);
+}
+
+/* 6. Secões*/
+
+section{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2{
+    color: #FF4FA3;
+    font-size: 32px;
+}
+
+/* 7. Galeria */
+
+.galeria{
+    display: grid;
+    
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.galeria img{
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.galeria img:hover{
+    transform: scale(1.03);
+}
+
+/* 8. Rodapé */
+
+footer{
+    background-color: #211532;
+    padding: 20px 40px;
+
+    text-align: center;
+}
+
+/* 9. Responsividade */
+@media (max-width: 650px) {
+    header{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner h2{
+        font-size: 30px;
+    }
+
+    .galeria{
+        grid-template-columns: 1fr;
+    }
+}
